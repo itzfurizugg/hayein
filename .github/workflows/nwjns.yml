@@ -61,6 +61,5 @@ jobs:
             git commit --author="${{ secrets.GIT_NAME }} <${{ secrets.GIT_EMAIL }}>" -m "lucu lo lol $i/2"
             git push origin main
             
-            # Jeda 2 detik antar commit
             sleep 2
           done
