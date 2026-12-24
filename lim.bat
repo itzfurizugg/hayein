@@ -34,4 +34,4 @@ if "%pilih%"=="3" (
 echo.
 echo  Ingat: jangan pernah bertanya "gimana caranya?"
 pause
-REM Updated at Wed Dec  2 20:57:28 UTC 2026
+REM Updated at Thu Dec 24 05:29:49 UTC 2026
